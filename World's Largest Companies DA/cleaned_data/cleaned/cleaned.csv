@@ -1,0 +1,51 @@
+rank,company,country,industry,revenue,profit,employees,profit_margin,revenue_per_employee,profitability_category
+1,Amazon,United States,Retail Information technology,716,80,1576000,11.17,0.45,Medium
+2,Walmart,United States,Retail,713,22,2100000,3.09,0.34,Low
+3,State Grid Corporation of China,China,Electricity,545,9,1361423,1.65,0.4,Low
+4,Saudi Aramco,Saudi Arabia,Oil and gas,480,106,73311,22.08,6.55,High
+5,China National Petroleum Corporation,China,Oil and gas,476,25,1026301,5.25,0.46,Medium
+6,China Petrochemical Corporation,China,Oil and gas,429,9,513434,2.1,0.84,Low
+7,Apple,United States,Information technology,416,112,166000,26.92,2.51,High
+8,Alphabet,United States,Information technology,402,132,190820,32.84,2.11,High
+9,UnitedHealth Group,United States,Healthcare,400,14,400000,3.5,1.0,Low
+10,Berkshire Hathaway,United States,Financials,371,89,392400,23.99,0.95,High
+11,CVS Health,United States,Healthcare,357,8,259500,2.24,1.38,Low
+12,Volkswagen Group,Germany,Automotive,348,18,684025,5.17,0.51,Medium
+13,ExxonMobil,United States,Oil and gas,344,36,61500,10.47,5.59,Medium
+14,Vitol,Switzerland,Commodities,331,13,1560,3.93,212.18,Low
+15,Shell,United Kingdom,Oil and gas,323,19,103000,5.88,3.14,Medium
+16,China State Construction Engineering,China,Construction,320,4,382894,1.25,0.84,Low
+17,Toyota,Japan,Automotive,312,34,380793,10.9,0.82,Medium
+18,McKesson,United States,Healthcare,308,3,48000,0.97,6.42,Low
+19,Microsoft,United States,Information technology,281,101,228000,35.94,1.23,High
+20,Cencora,United States,Healthcare,262,2,44000,0.76,5.95,Low
+21,Trafigura,Singapore,Commodities,244,7,12479,2.87,19.55,Low
+22,Costco,United States,Retail,242,6,316000,2.48,0.77,Low
+23,JPMorgan Chase,United States,Financials,239,50,309926,20.92,0.77,High
+24,Industrial and Commercial Bank of China,China,Financials,222,51,419252,22.97,0.53,High
+25,Schwarz Gruppe,Germany,Retail,220,14,604000,6.36,0.36,Medium
+26,TotalEnergies,France,Oil and gas,218,21,102579,9.63,2.13,Medium
+27,Glencore,Switzerland,Commodities,217,4,83426,1.84,2.6,Low
+28,Nvidia,United States,Semiconductors,215,120,36000,55.81,5.97,High
+29,BP,United Kingdom,Oil and gas,213,15,79400,7.04,2.68,Medium
+30,Cardinal Health,United States,Healthcare,205,0,47520,0.0,4.31,Low
+31,Stellantis,Netherlands,Automotive,204,20,258275,9.8,0.79,Medium
+32,Chevron,United States,Oil and gas,200,21,45600,10.5,4.39,Medium
+33,China Construction Bank,China,Financials,199,47,376871,23.62,0.53,High
+34,Samsung Electronics,South Korea,Electronics,198,11,267860,5.56,0.74,Medium
+35,Foxconn,Taiwan,Electronics,197,4,621393,2.03,0.32,Low
+36,Cigna,United States,Healthcare,195,5,71413,2.56,2.73,Low
+37,Agricultural Bank of China,China,Financials,192,38,451003,19.79,0.43,High
+38,China Railway Engineering Corporation,China,Construction,178,2,314149,1.12,0.57,Low
+39,Cargill,United States,Conglomerate,177,18,160000,10.17,1.11,Medium
+40,Ford Motor Company,United States,Automotive,176,4,177000,2.27,0.99,Low
+41,Bank of China,China,Financials,172,33,306931,19.19,0.56,High
+42,Bank of America,United States,Financials,171,26,212985,15.2,0.8,High
+43,General Motors,United States,Automotive,171,10,163000,5.85,1.05,Medium
+44,Elevance Health,United States,Healthcare,171,6,104900,3.51,1.63,Low
+45,BMW Group,Germany,Automotive,168,12,154950,7.14,1.08,Medium
+46,Mercedes-Benz Group,Germany,Automotive,165,15,166056,9.09,0.99,Medium
+47,Meta Platforms,United States,Social media,164,62,78450,37.8,2.09,High
+48,China Railway Construction Corporation,China,Construction,160,2,336433,1.25,0.48,Low
+49,Baowu Steel,China,Steel,157,2,258697,1.27,0.61,Low
+50,Citigroup,United States,Financials,156,9,237925,5.77,0.66,Medium
